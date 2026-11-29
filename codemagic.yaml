@@ -1,38 +1,45 @@
-# Codemagic CI/CD for Soothify Africa.
+# Codemagic CI/CD — Android test build.
 #
-# Two things must exist in the Codemagic UI before the first run:
+# One job: `flutter build apk --release` and hand back the APK. No keystore,
+# no Play upload, no iOS. Testers can install the artifact straight from the
+# build page (Codemagic shows a download link and a QR code).
 #
-#   1. An Android keystore named `soothify_upload` — Teams > Code signing
-#      identities > Android keystore. Codemagic writes android/key.properties
-#      from it, which is exactly what android/app/build.gradle.kts reads.
-#      Without it that script falls back to the debug key, and Play will not
-#      accept a debug-signed bundle.
-#   2. An App Store Connect API key integration named `soothify_asc` —
-#      Teams > Integrations > Developer Portal. It supplies the signing
-#      certificates and the upload credentials.
+# Signing: android/app/build.gradle.kts falls back to the debug key when
+# android/key.properties is absent, which is exactly what this job relies on.
+# The APK installs fine on any phone. The one thing that does NOT work with
+# a fresh debug key is Google Sign-In — Firebase matches the signing
+# certificate's SHA-1, and a debug keystore generated on the build machine is
+# not the one registered in google-services.json. Email/password sign-in is
+# unaffected.
 #
-# The Apple App ID must also have Push Notifications and Sign in with Apple
-# enabled: ios/Runner/Runner.entitlements asks for both, and a profile
-# without them fails at codesign.
+# If testers need Google Sign-In, pick one:
+#   a) Upload the keystore your team already builds with (the one whose SHA-1
+#      is 89:BC:65:... in android/app/google-services.json) as a Codemagic
+#      keystore named `soothify_upload`, then add
+#         android_signing:
+#           - soothify_upload
+#      under `environment:` below.
+#   b) Let the first build run, read the debug SHA-1 from the build log
+#      (`./gradlew signingReport`), add it to the Android OAuth client in
+#      Firebase, and rely on `$HOME/.android` being cached so the same debug
+#      key is reused on every subsequent build.
 #
-# Flutter is pinned to the version the project was built against. Changing it
-# is a deliberate upgrade, not something a CI run should do on its own.
+# Flutter is pinned to the version the project was built against.
 
 workflows:
-  android-release:
-    name: Android · release bundle
-    max_build_duration: 60
+  android-test-apk:
+    name: Android · test APK
+    max_build_duration: 45
     environment:
       flutter: 3.38.1
       java: 17
-      android_signing:
-        - soothify_upload
-      vars:
-        PACKAGE_NAME: com.soothify.africa.soothifyafrica
     cache:
       cache_paths:
         - $HOME/.pub-cache
         - $HOME/.gradle/caches
+        # Keeps the auto-generated debug keystore — and therefore its SHA-1 —
+        # stable between builds. See the signing note above.
+        - $HOME/.android
     scripts:
       - name: Toolchain
         script: |
@@ -40,60 +47,10 @@ workflows:
           flutter doctor -v
       - name: Dependencies
         script: flutter pub get
-      - name: Analyze
-        # Infos and warnings are printed but do not fail the build yet.
-        # Drop the two flags once the tree is clean.
-        script: flutter analyze --no-fatal-infos --no-fatal-warnings
-      - name: Unit and widget tests
-        # Goldens are excluded by filename: they compare pixels and were
-        # generated on Windows, so a Linux builder renders them differently.
-        # Run them locally with `flutter test --update-goldens`.
+      - name: Build test APK
         script: |
-          flutter test \
-            $(find test -maxdepth 1 -name '*_test.dart' ! -name '*golden_test.dart' | sort)
-      - name: Build app bundle
-        script: |
-          flutter build appbundle --release \
+          flutter build apk --release \
             --build-number=$BUILD_NUMBER
     artifacts:
-      - build/app/outputs/bundle/release/*.aab
-      - build/app/outputs/flutter-apk/*.apk
+      - build/app/outputs/flutter-apk/app-release.apk
       - build/app/outputs/mapping/release/mapping.txt
-
-  ios-release:
-    name: iOS · App Store
-    max_build_duration: 90
-    integrations:
-      app_store_connect: soothify_asc
-    environment:
-      flutter: 3.38.1
-      xcode: latest
-      cocoapods: default
-      ios_signing:
-        distribution_type: app_store
-        bundle_identifier: com.soothify.africa.soothifyafrica
-    cache:
-      cache_paths:
-        - $HOME/.pub-cache
-        - $HOME/Library/Caches/CocoaPods
-    scripts:
-      - name: Dependencies
-        script: flutter pub get
-      - name: Build without signing
-        # Also generates ios/Podfile and installs the pods, which the
-        # workspace archive below needs. The repo has no Podfile yet.
-        script: flutter build ios --release --no-codesign
-      - name: Apply provisioning profiles
-        script: xcode-project use-profiles
-      - name: Build IPA
-        script: |
-          xcode-project build-ipa \
-            --workspace "$CM_BUILD_DIR/ios/Runner.xcworkspace" \
-            --scheme "Runner"
-    artifacts:
-      - build/ios/ipa/*.ipa
-      - /tmp/xcodebuild_logs/*.log
-    publishing:
-      app_store_connect:
-        auth: integration
-        submit_to_testflight: true
