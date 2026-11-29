@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Push. `development` is what Xcode writes when the capability is
+	     added; the App Store export step re-signs with `production` for
+	     distribution, so this file is correct for both. Without it FCM's
+	     getToken() fails on iOS and no push or reminder ever arrives. -->
+	<key>aps-environment</key>
+	<string>development</string>
+	<!-- Sign in with Apple. The app offers the button next to Google, so the
+	     capability has to be on the App ID as well as here — a profile
+	     without it fails at codesign, not at runtime. -->
+	<key>com.apple.developer.applesignin</key>
+	<array>
+		<string>Default</string>
+	</array>
+</dict>
+</plist>

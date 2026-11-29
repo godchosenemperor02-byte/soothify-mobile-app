@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<!-- "Spaces Around Me" measures how far each studio is. Asked for
+	     only when that screen is opened, and the list works without it. -->
+	<!-- The session call: ZEGOCLOUD needs both, and asks for them when
+	     somebody joins a call rather than at launch. -->
+	<key>NSCameraUsageDescription</key>
+	<string>Soothify uses your camera for video sessions with your coach.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Soothify uses your microphone so you and your coach can hear each other.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Soothify uses your location to show how far away each studio, sanctuary and spa is. The list works without it.</string>
+	<!-- Was ${PRODUCT_NAME}, which resolves to the target name: the icon
+	     read "Runner". Matches android:label's @string/appName. -->
+	<key>CFBundleDisplayName</key>
+	<string>Soothify</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>soothifyafrica</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+	<!-- Google Sign-In hands control back to the app through this scheme.
+	     It is REVERSED_CLIENT_ID from GoogleService-Info.plist; without it
+	     the consent screen opens and never returns. -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.1019884263236-e57oavubo57ija01ho7umrghtm1gljjj</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

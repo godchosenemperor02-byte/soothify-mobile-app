@@ -1,0 +1,179 @@
+Resolving dependencies...
+Downloading packages...
+  _flutterfire_internals 1.3.77 (1.3.79 available)
+  archive 4.5.2 (4.6.0 available)
+  audioplayers 6.7.1 (6.8.1 available)
+  audioplayers_android 5.2.1 (5.3.0 available)
+  audioplayers_darwin 6.4.0 (6.5.0 available)
+  audioplayers_linux 4.2.1 (4.3.0 available)
+  audioplayers_platform_interface 7.1.1 (7.2.0 available)
+  audioplayers_web 5.2.1 (5.3.0 available)
+  audioplayers_windows 4.3.1 (4.4.1 available)
+  cached_network_image 3.4.1 (4.0.6 available)
+  cached_network_image_platform_interface 4.1.1 (5.0.3 available)
+  cached_network_image_web 1.3.1 (2.0.4 available)
+  characters 1.4.0 (1.4.1 available)
+  cli_util 0.4.2 (0.6.0 available)
+  clock 1.1.2 (1.1.3 available)
+  connectivity_plus 6.1.5 (7.3.2 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  crypto 3.0.7 (3.0.8 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
+  dbus 0.7.15 (0.8.0 available)
+  device_info_plus 11.5.0 (13.3.0 available)
+  device_info_plus_platform_interface 7.0.3 (8.1.0 available)
+  file_picker 10.3.8 (13.3.3 available)
+  firebase_core 4.15.0 (5.1.0 available)
+  firebase_core_web 3.12.0 (4.1.0 available)
+  firebase_messaging 16.7.0 (17.0.1 available)
+  firebase_messaging_platform_interface 4.10.0 (4.11.1 available)
+  firebase_messaging_web 4.2.5 (4.3.1 available)
+  flutter_cache_manager 3.4.2 (3.5.0 available)
+  flutter_callkit_incoming 3.0.0 (3.1.6 available)
+  flutter_local_notifications 21.0.0 (23.0.1 available)
+  flutter_local_notifications_linux 8.0.0 (9.0.0 available)
+  flutter_local_notifications_platform_interface 11.0.0 (13.0.0 available)
+  flutter_local_notifications_windows 3.0.0 (4.0.1 available)
+  flutter_map 7.0.2 (8.3.2 available)
+  flutter_svg 2.3.0 (2.3.3 available)
+  flutter_volume_controller 1.3.4 (2.0.2 available)
+  geolocator 13.0.4 (14.1.2 available)
+  geolocator_android 4.6.2 (5.2.1 available)
+  google_sign_in 6.3.0 (7.2.0 available)
+  google_sign_in_android 6.2.1 (7.2.19 available)
+  google_sign_in_ios 5.9.0 (6.4.0 available)
+  google_sign_in_platform_interface 2.5.0 (3.1.0 available)
+  google_sign_in_web 0.12.4+4 (1.1.3 available)
+  jni 1.0.3 (1.1.2 available)
+  jni_flutter 1.0.3 (1.0.4+1 available)
+  js 0.6.7 (0.7.2 available)
+  latlong2 0.9.1 (0.10.1 available)
+  matcher 0.12.17 (0.12.20 available)
+  material_color_utilities 0.11.1 (0.13.1 available)
+  meta 1.17.0 (1.19.0 available)
+  mgrs_dart 2.0.0 (3.0.0 available)
+  native_device_orientation 2.1.0 (2.1.3 available)
+  nm 0.5.0 (0.6.0 available)
+  octo_image 2.1.0 (2.1.4 available)
+  package_config 2.2.0 (3.0.0 available)
+  package_info_plus 8.3.1 (10.2.2 available)
+  package_info_plus_platform_interface 3.2.1 (4.1.0 available)
+  path_provider_foundation 2.5.1 (2.6.0 available)
+  permission_handler 12.0.3 (13.0.2 available)
+  permission_handler_android 13.0.1 (14.1.1 available)
+  permission_handler_apple 9.6.4 (9.6.5 available)
+  permission_handler_windows 0.2.2 (0.2.4 available)
+  petitparser 7.0.2 (7.1.0 available)
+  platform 3.1.6 (3.2.0 available)
+  pointycastle 3.9.1 (4.0.0 available)
+  proj4dart 2.1.0 (3.0.0 available)
+  proximity_sensor 1.4.0 (2.0.0 available)
+  screen_brightness 0.2.2+1 (2.1.11 available)
+  screen_brightness_android 0.1.0+2 (2.1.6 available)
+  screen_brightness_ios 0.1.0 (2.1.4 available)
+  screen_brightness_macos 0.1.0+1 (2.1.4 available)
+  screen_brightness_platform_interface 0.1.0 (2.1.2 available)
+  screen_brightness_windows 0.1.3 (2.1.2 available)
+  share_plus 12.0.2 (13.3.1 available)
+  share_plus_platform_interface 6.1.0 (7.2.0 available)
+  shared_preferences 2.5.5 (2.5.6 available)
+  shared_preferences_android 2.4.23 (2.5.4 available)
+  shared_preferences_foundation 2.5.7 (2.6.1 available)
+  shimmer 3.0.0 (4.0.0 available)
+  sign_in_with_apple 6.1.4 (8.2.0 available)
+  sign_in_with_apple_platform_interface 1.1.0 (2.0.0 available)
+  sign_in_with_apple_web 2.1.1 (3.0.0 available)
+  sqflite 2.4.2 (2.4.6 available)
+  sqflite_android 2.4.2+2 (2.4.6 available)
+  sqflite_common 2.5.8 (2.5.17 available)
+  sqflite_darwin 2.4.2 (2.4.6 available)
+  sqflite_platform_interface 2.4.0 (2.4.4 available)
+  stack_trace 1.12.1 (1.12.2 available)
+  synchronized 3.4.0 (3.6.1+1 available)
+  test_api 0.7.7 (0.7.15 available)
+  timezone 0.11.1 (0.11.2 available)
+  unicode 0.3.1 (1.1.9 available)
+  url_launcher 6.3.2 (6.3.3 available)
+  url_launcher_android 6.3.30 (6.3.33 available)
+  vector_graphics 1.2.3 (1.2.7 available)
+  vector_graphics_codec 1.1.13 (1.2.0 available)
+  vector_graphics_compiler 1.3.0 (1.3.5 available)
+  vector_math 2.2.0 (2.4.4 available)
+  vibration 3.1.8 (3.2.1 available)
+  video_player 2.11.1 (2.14.1 available)
+  video_player_android 2.9.5 (2.12.2 available)
+  video_player_avfoundation 2.12.0 (2.12.3 available)
+  vm_service 15.3.0 (15.4.0 available)
+  wakelock_plus 1.3.3 (1.8.2 available)
+  wakelock_plus_platform_interface 1.5.1 (1.7.0 available)
+  web 1.1.1 (1.1.2 available)
+  webview_flutter_android 4.12.0 (4.14.1 available)
+  webview_flutter_wkwebview 3.25.1 (3.27.2 available)
+  win32 5.15.0 (6.4.0 available)
+  win32_registry 2.1.0 (3.0.3 available)
+  xml 6.6.1 (7.1.0 available)
+  zego_plugin_adapter 2.14.2 (2.14.3 available)
+  zego_uikit 2.29.3 (2.29.4 available)
+  zego_uikit_prebuilt_call 4.24.5 (4.24.7 available)
+  zego_uikit_signaling_plugin 2.8.22 (2.8.23 available)
+  zego_zim 2.29.0+1 (3.3.0+1 available)
+Got dependencies!
+117 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading /home/daniel/Desktop/flutter apps/SoothifyAfrica/soothifyafrica/test/partner_test.dart                                                                                               00:01 +0: loading /home/daniel/Desktop/flutter apps/SoothifyAfrica/soothifyafrica/test/partner_test.dart                                                                                               00:02 +0: loading /home/daniel/Desktop/flutter apps/SoothifyAfrica/soothifyafrica/test/partner_test.dart                                                                                               00:03 +0: loading /home/daniel/Desktop/flutter apps/SoothifyAfrica/soothifyafrica/test/partner_test.dart                                                                                               00:04 +0: loading /home/daniel/Desktop/flutter apps/SoothifyAfrica/soothifyafrica/test/partner_test.dart                                                                                               00:05 +0: loading /home/daniel/Desktop/flutter apps/SoothifyAfrica/soothifyafrica/test/partner_test.dart                                                                                               00:05 +0: partner overview, light                                                                                                                                                                      00:06 +0: partner overview, light                                                                                                                                                                      00:07 +0: partner overview, light                                                                                                                                                                      00:07 +1: partner overview, light                                                                                                                                                                      00:07 +1: partner guest list, light                                                                                                                                                                    00:07 +2: partner guest list, light                                                                                                                                                                    00:07 +2: partner overview, dark                                                                                                                                                                       00:07 +3: partner overview, dark                                                                                                                                                                       00:07 +3: partner guest list, dark                                                                                                                                                                     00:08 +3: partner guest list, dark                                                                                                                                                                     00:08 +4: partner guest list, dark                                                                                                                                                                     00:08 +4: the metrics are the frame’s own figures                                                                                                                                                      00:08 +5: the metrics are the frame’s own figures                                                                                                                                                      00:08 +5: answering a request takes it out of the feed                                                                                                                                                 00:09 +5: answering a request takes it out of the feed                                                                                                                                                 00:09 +6: answering a request takes it out of the feed                                                                                                                                                 00:09 +6: the door list counts, filters and searches                                                                                                                                                   00:09 +7: the door list counts, filters and searches                                                                                                                                                   00:09 +7: checking a guest in moves them, once                                                                                                                                                         00:10 +7: checking a guest in moves them, once                                                                                                                                                         00:10 +8: checking a guest in moves them, once                                                                                                                                                         00:10 +8: the payout ledger partner ledger, light                                                                                                                                                      00:10 +9: the payout ledger partner ledger, light                                                                                                                                                      00:10 +9: the payout ledger partner ledger, dark                                                                                                                                                       00:11 +9: the payout ledger partner ledger, dark                                                                                                                                                       00:11 +10: the payout ledger partner ledger, dark                                                                                                                                                      00:11 +10: the payout ledger it shows the frame’s figures                                                                                                                                              00:11 +11: the payout ledger it shows the frame’s figures                                                                                                                                              00:11 +11: the payout ledger only the newest line can be disputed                                                                                                                                      00:11 +12: the payout ledger only the newest line can be disputed                                                                                                                                      00:11 +12: the master schedule partner schedule, light                                                                                                                                                 00:11 +13: the master schedule partner schedule, light                                                                                                                                                 00:11 +13: the master schedule partner schedule, dark                                                                                                                                                  00:12 +13: the master schedule partner schedule, dark                                                                                                                                                  00:12 +14: the master schedule partner schedule, dark                                                                                                                                                  00:12 +14: the master schedule the week carries the frame’s eight classes                                                                                                                              00:12 +14: the master schedule the week carries the frame’s eight classes                                                                                                                              
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+'package:flutter/src/animation/animation_controller.dart': Failed assertion: line 949 pos 12:
+'elapsedInSeconds >= 0.0': is not true.
+
+Either the assertion indicates an error in the framework itself, or we should provide substantially
+more information in this error message to help you determine and fix the underlying cause.
+In either case, please report this assertion by filing a bug on GitHub:
+  https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+
+When the exception was thrown, this was the stack:
+#2      AnimationController._tick (package:flutter/src/animation/animation_controller.dart:949:12)
+#3      Ticker._tick (package:flutter/src/scheduler/ticker.dart:269:12)
+#4      SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1434:15)
+#5      SchedulerBinding.handleBeginFrame.<anonymous closure> (package:flutter/src/scheduler/binding.dart:1265:11)
+#6      _LinkedHashMapMixin.forEach (dart:_compact_hash:765:13)
+#7      SchedulerBinding.handleBeginFrame (package:flutter/src/scheduler/binding.dart:1263:17)
+#8      AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:1333:9)
+#11     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#12     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:1324:27)
+#13     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1048:11)
+#16     TestWidgetsFlutterBinding._runTest (package:flutter_test/src/binding.dart:1033:10)
+#17     AutomatedTestWidgetsFlutterBinding.runTest.<anonymous closure> (package:flutter_test/src/binding.dart:1564:24)
+#18     FakeAsync.run.<anonymous closure>.<anonymous closure> (package:fake_async/fake_async.dart:182:47)
+#23     withClock (package:clock/src/default.dart:52:10)
+#24     FakeAsync.run.<anonymous closure> (package:fake_async/fake_async.dart:182:15)
+#29     FakeAsync.run (package:fake_async/fake_async.dart:181:52)
+#30     AutomatedTestWidgetsFlutterBinding.runTest (package:flutter_test/src/binding.dart:1561:15)
+#31     testWidgets.<anonymous closure> (package:flutter_test/src/widget_tester.dart:184:24)
+#32     Declarer.test.<anonymous closure>.<anonymous closure> (package:test_api/src/backend/declarer.dart:242:19)
+<asynchronous suspension>
+#33     Declarer.test.<anonymous closure> (package:test_api/src/backend/declarer.dart:240:7)
+<asynchronous suspension>
+#34     Invoker._waitForOutstandingCallbacks.<anonymous closure> (package:test_api/src/backend/invoker.dart:282:9)
+<asynchronous suspension>
+(elided 14 frames from class _AssertionError and dart:async)
+
+
+This exception was thrown in the context of a scheduler callback. When the scheduler callback was _registered_ (as opposed to when the exception was thrown), this was the stack:
+#2      SchedulerBinding.scheduleFrameCallback (package:flutter/src/scheduler/binding.dart:617:49)
+#3      Ticker.scheduleTick (package:flutter/src/scheduler/ticker.dart:285:46)
+#4      Ticker.start (package:flutter/src/scheduler/ticker.dart:192:7)
+#5      AnimationController._startSimulation (package:flutter/src/animation/animation_controller.dart:870:42)
+#6      AnimationController._animateToInternal (package:flutter/src/animation/animation_controller.dart:687:12)
+#7      AnimationController.reverse (package:flutter/src/animation/animation_controller.dart:521:12)
+#8      SnackbarController._removeEntry (package:get/get_navigation/src/snackbar/snackbar_controller.dart:314:19)
+#23     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:193:12)
+(elided 16 frames from class _FrameCallbackEntry, class _Timer, dart:async, dart:async-patch, and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +14 -1: the master schedule the week carries the frame’s eight classes [E]                                                                                                                       
+  Test failed. See exception logs above.
+  The test description was: the week carries the frame’s eight classes
+  
+
+To run this test again: /home/daniel/snap/flutter/common/flutter/bin/cache/dart-sdk/bin/dart test /home/daniel/Desktop/flutter apps/SoothifyAfrica/soothifyafrica/test/partner_test.dart -p vm --plain-name 'the master schedule the week carries the frame’s eight classes'
+00:12 +14 -1: the master schedule stepping a week reloads it                                                                                                                                           00:13 +14 -1: the master schedule stepping a week reloads it                                                                                                                                           00:13 +15 -1: the master schedule stepping a week reloads it                                                                                                                                           00:13 +15 -1: adding a class slot add slot, light                                                                                                                                                      00:14 +15 -1: adding a class slot add slot, light                                                                                                                                                      00:14 +16 -1: adding a class slot add slot, light                                                                                                                                                      00:14 +16 -1: adding a class slot add slot, dark                                                                                                                                                       00:14 +17 -1: adding a class slot add slot, dark                                                                                                                                                       00:14 +17 -1: adding a class slot it opens on the frame’s own answers                                                                                                                                  00:14 +18 -1: adding a class slot it opens on the frame’s own answers                                                                                                                                  00:14 +18 -1: adding a class slot the allocation cannot exceed the room                                                                                                                                00:15 +18 -1: adding a class slot the allocation cannot exceed the room                                                                                                                                00:15 +19 -1: adding a class slot the allocation cannot exceed the room                                                                                                                                00:15 +19 -1: adding a class slot nothing is created until the class is named                                                                                                                          00:15 +20 -1: adding a class slot nothing is created until the class is named                                                                                                                          00:15 +20 -1: the door live roster, light                                                                                                                                                              00:15 +21 -1: the door live roster, light                                                                                                                                                              00:15 +21 -1: the door live roster, dark                                                                                                                                                               00:15 +22 -1: the door live roster, dark                                                                                                                                                               00:15 +22 -1: the door it opens on the frame’s class and members                                                                                                                                       00:15 +23 -1: the door it opens on the frame’s class and members                                                                                                                                       00:15 +23 -1: the door a good code admits the member                                                                                                                                                   00:16 +23 -1: the door a good code admits the member                                                                                                                                                   00:16 +24 -1: the door a good code admits the member                                                                                                                                                   00:16 +24 -1: the door an expired code offers provisional entry                                                                                                                                        00:17 +24 -1: the door an expired code offers provisional entry                                                                                                                                        00:17 +25 -1: the door an expired code offers provisional entry                                                                                                                                        00:17 +25 -1: the door granting entry needs a reason, and marks them provisional                                                                                                                       00:18 +25 -1: the door granting entry needs a reason, and marks them provisional                                                                                                                       00:19 +25 -1: the door granting entry needs a reason, and marks them provisional                                                                                                                       00:19 +26 -1: the door granting entry needs a reason, and marks them provisional                                                                                                                       00:19 +26 -1: the door the receipt names who was admitted                                                                                                                                              00:19 +27 -1: the door the receipt names who was admitted                                                                                                                                              00:19 +27 -1: Some tests failed.                                                                                                                                                                       
