@@ -1,30 +1,14 @@
-# Codemagic CI/CD — Android test build.
+# Codemagic — builds a test APK for Android.
 #
-# One job: `flutter build apk --release` and hand back the APK. No keystore,
-# no Play upload, no iOS. Testers can install the artifact straight from the
-# build page (Codemagic shows a download link and a QR code).
+# Nothing to set up: this signs with the debug key automatically, so it
+# installs on any phone straight away. Testers log in with email/password.
 #
-# Signing: android/app/build.gradle.kts falls back to the debug key when
-# android/key.properties is absent, which is exactly what this job relies on.
-# The APK installs fine on any phone. The one thing that does NOT work with
-# a fresh debug key is Google Sign-In — Firebase matches the signing
-# certificate's SHA-1, and a debug keystore generated on the build machine is
-# not the one registered in google-services.json. Email/password sign-in is
-# unaffected.
+# The one thing that will not work on this build is Google Sign-In, because
+# Google only trusts apps signed with a certificate it has on file for your
+# project. If testers need Google Sign-In, see "To make Google Sign-In work"
+# at the bottom of this file — it is one keystore upload, no code change.
 #
-# If testers need Google Sign-In, pick one:
-#   a) Upload the keystore your team already builds with (the one whose SHA-1
-#      is 89:BC:65:... in android/app/google-services.json) as a Codemagic
-#      keystore named `soothify_upload`, then add
-#         android_signing:
-#           - soothify_upload
-#      under `environment:` below.
-#   b) Let the first build run, read the debug SHA-1 from the build log
-#      (`./gradlew signingReport`), add it to the Android OAuth client in
-#      Firebase, and rely on `$HOME/.android` being cached so the same debug
-#      key is reused on every subsequent build.
-#
-# Flutter is pinned to the version the project was built against.
+# No Play upload. No iOS. The APK appears under Artifacts on the build page.
 
 workflows:
   android-test-apk:
@@ -37,9 +21,6 @@ workflows:
       cache_paths:
         - $HOME/.pub-cache
         - $HOME/.gradle/caches
-        # Keeps the auto-generated debug keystore — and therefore its SHA-1 —
-        # stable between builds. See the signing note above.
-        - $HOME/.android
     scripts:
       - name: Toolchain
         script: |
@@ -54,3 +35,31 @@ workflows:
     artifacts:
       - build/app/outputs/flutter-apk/app-release.apk
       - build/app/outputs/mapping/release/mapping.txt
+
+# ---------------------------------------------------------------------------
+# To make Google Sign-In work
+#
+# 1. Get debug.keystore from the computer where you normally run the app in
+#    debug mode:
+#        Windows: C:\Users\<you>\.android\debug.keystore
+#        Mac/Linux: ~/.android/debug.keystore
+#    (The signing report in android/.gitignore says the team's one is on
+#    /home/daniel — that is the file to ask for if it is not on your machine.)
+#
+# 2. Check it is the right one:
+#        keytool -list -v -keystore debug.keystore -alias androiddebugkey -storepass android
+#    The SHA1 line must read:
+#        89:BC:65:36:82:53:1D:DF:64:1C:3D:E8:F7:FA:06:55:DD:1B:6C:DA
+#
+# 3. In Codemagic: Teams > Code signing identities > Android keystore >
+#    Add keystore
+#        Name:              soothify_upload
+#        Keystore file:     that debug.keystore
+#        Keystore password: android
+#        Key alias:         androiddebugkey
+#        Key password:      android
+#
+# 4. Add these two lines under `environment:` above, then rebuild:
+#        android_signing:
+#          - soothify_upload
+# ---------------------------------------------------------------------------
