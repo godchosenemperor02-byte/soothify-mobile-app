@@ -59,7 +59,7 @@ class ComingSoonBanner extends StatelessWidget {
           SizedBox(height: 10.v),
           Text(
             'library.comingSoonBody'.tr,
-            style: CustomTextStyles.comingSoonBody,
+            style: CustomTextStyles.comingSoonShelfBody, // CHANGED
           ),
           SizedBox(height: 16.v),
           // Side by side rather than stacked: two full-width 52s under a
